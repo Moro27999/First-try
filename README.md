@@ -1,2 +1,2 @@
 # First-try
-have nothing
+这是我学习 GitHub 的练习
